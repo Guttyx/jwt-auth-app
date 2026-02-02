@@ -1,0 +1,240 @@
+.hello-page {
+  min-height: calc(100vh - 80px);
+  padding: 2rem;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.hello-container {
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.hello-title {
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  text-align: center;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.2;
+}
+
+.hello-subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 2rem;
+  font-size: clamp(0.9rem, 1.5vw, 1rem);
+  padding: 0 1rem;
+}
+
+.hello-button {
+  display: block;
+  margin: 0 auto 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 1rem 3rem;
+  border: none;
+  border-radius: 8px;
+  font-size: clamp(1rem, 1.5vw, 1.1rem);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  width: auto;
+  max-width: 100%;
+}
+
+.hello-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.hello-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.hello-error {
+  background-color: #fee;
+  color: #c33;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid #c33;
+  text-align: center;
+  font-size: clamp(0.9rem, 1.5vw, 1rem);
+  word-wrap: break-word;
+}
+
+.hello-response {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.response-title {
+  color: #22c55e;
+  margin-bottom: 1.5rem;
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+}
+
+.response-message {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  word-wrap: break-word;
+}
+
+.response-section {
+  margin-bottom: 1.5rem;
+}
+
+.response-section h3 {
+  color: #333;
+  margin-bottom: 1rem;
+  font-size: clamp(1rem, 1.5vw, 1.1rem);
+}
+
+.response-data {
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.response-data p {
+  margin: 0.5rem 0;
+  color: #555;
+  font-size: clamp(0.9rem, 1.5vw, 1rem);
+  word-wrap: break-word;
+}
+
+.response-raw {
+  margin-top: 1.5rem;
+  cursor: pointer;
+}
+
+.response-raw summary {
+  color: #667eea;
+  font-weight: 600;
+  padding: 0.5rem;
+  user-select: none;
+  font-size: clamp(0.9rem, 1.5vw, 1rem);
+}
+
+.response-raw pre {
+  background: #1e1e1e;
+  color: #d4d4d4;
+  padding: 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin-top: 0.5rem;
+  font-size: clamp(0.8rem, 1.2vw, 0.9rem);
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+.hello-info {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.hello-info h3 {
+  color: #333;
+  margin-bottom: 1rem;
+  font-size: clamp(1.1rem, 1.5vw, 1.2rem);
+}
+
+.hello-info ol {
+  color: #555;
+  line-height: 1.8;
+  padding-left: 1.5rem;
+  font-size: clamp(0.9rem, 1.5vw, 1rem);
+}
+
+.hello-info code {
+  background: #f0f0f0;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  color: #e83e8c;
+  font-size: clamp(0.85rem, 1.2vw, 0.9rem);
+  word-wrap: break-word;
+}
+
+/* Responsive para tablets */
+@media (max-width: 1024px) {
+  .hello-page {
+    padding: 1.5rem;
+  }
+
+  .hello-response,
+  .hello-info {
+    padding: 1.5rem;
+  }
+}
+
+/* Responsive para móviles */
+@media (max-width: 768px) {
+  .hello-page {
+    padding: 1rem;
+  }
+
+  .hello-container {
+    padding: 0;
+  }
+
+  .hello-button {
+    padding: 0.875rem 2rem;
+    width: calc(100% - 2rem);
+    max-width: 300px;
+  }
+
+  .hello-response,
+  .hello-info {
+    padding: 1.25rem;
+    border-radius: 12px;
+  }
+
+  .response-data {
+    padding: 0.875rem;
+  }
+
+  .hello-info ol {
+    padding-left: 1.25rem;
+  }
+}
+
+/* Responsive para móviles muy pequeños */
+@media (max-width: 480px) {
+  .hello-page {
+    padding: 0.5rem;
+  }
+
+  .hello-button {
+    width: 100%;
+    max-width: 100%;
+    padding: 0.875rem 1.5rem;
+  }
+
+  .hello-response,
+  .hello-info {
+    padding: 1rem;
+  }
+
+  .response-data {
+    padding: 0.75rem;
+  }
+
+  .response-raw pre {
+    padding: 0.75rem;
+  }
+}
